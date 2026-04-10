@@ -1,0 +1,74 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cierre</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="Logo_del_ITESM.svg" type="image/png">
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> 
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="Logo_del_ITESM.svg"></a>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="sobremi.html">SOBRE MÍ</a></li>
+                    <li><a href="competencia1.html">COMPETENCIA 1</a></li>
+                    <li><a href="competencia2.html">COMPETENCIA 2</a></li>
+                    <li><a href="cierre.html">CIERRE</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+            <h1>Cierre</h1>
+    </section>
+
+    <section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>¡Gracias por visitar mi Momentum!</h1>
+            <p>Ahora, a manera de cierre, quiero compartir este vídeo con fotos de algunas de mis actividades favoritas de mi Preparatoria, pueden faltar algunas porque no soy esa persona que toma muchas fotos pero espero te guste!</p>
+        </div>
+        <div class="about-col">
+        <iframe
+            src="https://drive.google.com/file/d/1x_C1GGwJ14wj0NTvagKWjBBEDoIbRb7w/preview"
+            width="100%"
+            height="480"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            frameborder="0">
+        </iframe>
+    </div>    
+</section>
+    
+    
+<!------- Contact Us ------->
+
+    
+    
+    
+<!-------- footer ---------->
+
+<section class="footer">
+        <p>made with <i class="fa fa-heart-o"></i> by Max Medina</p>
+</section>    
+  
+  
+<!----JavaScript for toggle menu---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script> 
+    
+</body>
+</html>    
